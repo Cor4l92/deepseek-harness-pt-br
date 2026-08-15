@@ -1,0 +1,43 @@
+# ============================================================
+# dsh-ptbr — .gitignore
+# Protege dados pessoais/privados do DeepSeek Harness.
+# NÃO remova estas regras sem entender o que está fazendo.
+# ============================================================
+
+# ---------- Segredos e credenciais (nunca commitar) ----------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+.credentials.yaml
+credentials*.yaml
+credentials*.json
+*.secret
+secrets.*
+token*
+*.token
+
+# ---------- Dados pessoais do Harness (~/.dsh) ----------
+.dsh/
+sessions/
+storages/
+.anonymous-user-id
+session_projcache.json
+workspace.json
+
+# ---------- Backups gerados pelo instalador ----------
+.backup-*/
+
+# ---------- Dependências e artefatos ----------
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# ---------- IDEs / editores ----------
+.idea/
+.vscode/
+*.swp
